@@ -1,0 +1,6 @@
+first_name,last_name,postal_code,expected
+John,Doe,560001,pass
+Jane,Smith,110001,pass
+,Doe,560001,fail
+John,,560001,fail
+John,Doe,,fail
